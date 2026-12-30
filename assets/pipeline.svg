@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img" aria-label="How my projects work: public data, load into SQLite, SQL questions, tests, dashboard">
+  <style>
+    .box{fill:#2a1f1a;stroke:#6b4331}
+    .t{font:600 15px 'Segoe UI',Arial,sans-serif;fill:#ffd9c4;text-anchor:middle}
+    .s{font:12px 'Segoe UI',Arial,sans-serif;fill:#a79f98;text-anchor:middle}
+    .b{opacity:0;animation:pop .6s ease forwards}
+    @keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    .lk{stroke:#6b4331;stroke-width:2;stroke-dasharray:6 6;animation:dash 1s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-12}}
+  </style>
+  <rect width="900" height="130" rx="14" fill="#1b1411"/>
+  <line class="lk" x1="150" y1="65" x2="215" y2="65"/><line class="lk" x1="345" y1="65" x2="410" y2="65"/>
+  <line class="lk" x1="540" y1="65" x2="605" y2="65"/><line class="lk" x1="735" y1="65" x2="760" y2="65"/>
+  <g class="b" style="animation-delay:.1s"><rect class="box" x="20" y="35" width="130" height="60" rx="12"/><text class="t" x="85" y="62">Public data</text><text class="s" x="85" y="80">Health Canada, TTC</text></g>
+  <g class="b" style="animation-delay:.4s"><rect class="box" x="215" y="35" width="130" height="60" rx="12"/><text class="t" x="280" y="62">Load safely</text><text class="s" x="280" y="80">retries, no duplicates</text></g>
+  <g class="b" style="animation-delay:.7s"><rect class="box" x="410" y="35" width="130" height="60" rx="12"/><text class="t" x="475" y="62">SQL questions</text><text class="s" x="475" y="80">CTEs, window functions</text></g>
+  <g class="b" style="animation-delay:1s"><rect class="box" x="605" y="35" width="130" height="60" rx="12"/><text class="t" x="670" y="62">Tests</text><text class="s" x="670" y="80">no network needed</text></g>
+  <g class="b" style="animation-delay:1.3s"><rect class="box" x="760" y="35" width="120" height="60" rx="12"/><text class="t" x="820" y="62">Result</text><text class="s" x="820" y="80">CSV, page, README</text></g>
+  <circle r="5" fill="#e8794b"><animateMotion dur="5s" repeatCount="indefinite" path="M 20 65 L 880 65"/></circle>
+</svg>

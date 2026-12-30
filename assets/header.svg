@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Gokul Shrivastav, data analyst">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1411"/><stop offset="1" stop-color="#3a2216"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8794b"/><stop offset="1" stop-color="#ffb38f"/>
+    </linearGradient>
+    <style>
+      .name{font:700 46px 'Segoe UI',Arial,sans-serif;fill:#f6ede6;animation:rise 1s ease both}
+      .role{font:600 24px 'Segoe UI',Arial,sans-serif;fill:#ffb38f;opacity:0}
+      .r1{animation:show 9s infinite 0s}.r2{animation:show 9s infinite 3s}.r3{animation:show 9s infinite 6s}
+      .sub{font:16px 'Segoe UI',Arial,sans-serif;fill:#c9bbb0;animation:rise 1.4s ease both}
+      .bar{transform-origin:0 0;animation:grow 1.2s ease .3s both}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+      @keyframes show{0%{opacity:0;transform:translateY(8px)}6%{opacity:1;transform:none}30%{opacity:1}36%{opacity:0}100%{opacity:0}}
+      @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      @keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+  <rect width="900" height="220" rx="18" fill="url(#bg)"/>
+  <g fill="#e8794b" opacity="0.35">
+    <circle cx="740" cy="50" r="4"><animate attributeName="cy" values="50;70;50" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="800" cy="120" r="6"><animate attributeName="cy" values="120;95;120" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="850" cy="60" r="3"><animate attributeName="cy" values="60;80;60" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="160" r="5"><animate attributeName="cy" values="160;140;160" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="860" cy="170" r="4"><animate attributeName="cy" values="170;150;170" dur="6s" repeatCount="indefinite"/></circle>
+  </g>
+  <text class="name" x="48" y="84">Gokul Shrivastav</text>
+  <rect class="bar" x="50" y="98" width="190" height="4" rx="2" fill="url(#line)"/>
+  <text class="role r1" x="50" y="140">Data analyst</text>
+  <text class="role r2" x="50" y="140">SQL, Power BI and Python</text>
+  <text class="role r3" x="50" y="140">Healthcare and pharmacy data</text>
+  <text class="sub" x="50" y="188">Small projects on public Canadian data, with tests and honest READMEs</text>
+</svg>
